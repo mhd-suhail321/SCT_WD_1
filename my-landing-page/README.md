@@ -1,16 +1,29 @@
-# React + Vite
+Adventure Co. - Responsive Landing Page
+This is a modern, high-performance landing page built for Happy Vibes (Adventure Co.), developed as part of my Web Development Internship Task 01. The project focuses on a premium user experience with an interactive navigation system and a responsive layout.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🎯 Project Requirements (Task 01)
+Responsive Design: A layout that adapts perfectly to mobile, tablet, and desktop screens.
 
-Currently, two official plugins are available:
+Interactive Navigation Menu: A menu that changes style/color upon scrolling.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Fixed Position: The navigation bar remains visible at the top of the viewport on all sections.
 
-## React Compiler
+Hover Effects: Interactive styles for menu items and call-to-action buttons.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🚀 Features
+Glassmorphism Navbar: Uses backdrop-filter for a modern, frosted-glass effect when scrolling.
 
-## Expanding the ESLint configuration
+Scroll Progress Bar: A visual indicator at the very top of the page showing reading progress.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Dynamic Sections: Includes Home, Destinations, Packages, and a functional Contact Form.
+
+High-Quality Visuals: Integrated with Unsplash API images for a realistic e-commerce feel.
+
+🛠️ Tech Stack
+Framework: React.js (Vite)
+
+Styling: Custom CSS3 (Flexbox & CSS Grid)
+
+Fonts: Outfit & Plus Jakarta Sans via Google Fonts
+
+Icons: Emoji-based icons for lightweight performance
