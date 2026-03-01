@@ -1,0 +1,215 @@
+/* App.css */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: #f8fafc;
+}
+
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+              url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?q=80&w=2070') center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.highlight { color: #38bdf8; }
+
+/* --- BUTTON STYLING --- */
+.btn-filled {
+  padding: 15px 35px;
+  background-color: #38bdf8; /* Bright Blue */
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-right: 15px;
+  transition: 0.3s;
+}
+
+.btn-filled:hover { background-color: #0ea5e9; transform: translateY(-3px); }
+
+.btn-outline {
+  padding: 15px 35px;
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.main-section { padding: 100px 10%; text-align: center; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 50px;
+}
+
+/* --- IMAGE STYLING --- */
+.destination-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.card-image {
+  height: 250px;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+}
+
+.card-info { padding: 25px; text-align: left; }
+
+.card-btn {
+  margin-top: 15px;
+  width: 100%;
+  padding: 12px;
+  background-color: #0f172a; /* Dark Navy */
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.card-btn:hover { background-color: #334155; }
+/* --- PACKAGES SECTION --- */
+.packages-bg {
+  background-color: #f1f5f9; /* Soft grey background to distinguish from other sections */
+  padding: 100px 10%;
+  text-align: center;
+}
+
+.packages-bg h2 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #0f172a;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.packages-bg .card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  border-bottom: 4px solid #38bdf8; /* Accent color border */
+}
+
+.packages-bg .card:hover {
+  transform: translateY(-10px);
+}
+
+.img-placeholder {
+  height: 200px;
+  background-color: #e2e8f0;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  background-image: linear-gradient(45deg, #cbd5e1 25%, transparent 25%), 
+                    linear-gradient(-45deg, #cbd5e1 25%, transparent 25%);
+  background-size: 20px 20px;
+}
+
+.price {
+  display: block;
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #38bdf8;
+  margin-top: 15px;
+}
+
+/* --- CONTACT SECTION --- */
+#contact {
+  padding: 100px 10%;
+  background-color: #ffffff;
+  text-align: center;
+}
+
+#contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #0f172a;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid #e2e8f0;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  border-color: #38bdf8;
+}
+
+/* Color for the "Send Vibe" button */
+.cta-main {
+  background-color: #38bdf8;
+  color: white;
+  padding: 15px 40px;
+  border: none;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+  align-self: center;
+}
+
+.cta-main:hover {
+  background-color: #0ea5e9;
+  box-shadow: 0 10px 20px rgba(56, 189, 248, 0.3);
+  transform: translateY(-2px);
+}
+
+/* Color for the "Book Now" button in Navbar */
+.book-now-btn {
+  background-color: #38bdf8;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-now-btn:hover {
+  background-color: #0ea5e9;
+  transform: scale(1.05);
+}
